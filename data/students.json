@@ -1,0 +1,42 @@
+[
+    {
+        "student_id": "in16/00037/25",
+        "name": "Barak kipkoech",
+        "age": 21,
+        "email": "kipkoechbarack@gmail.com",
+        "course": "Software Engineering",
+        "grade": 85.0
+    },
+    {
+        "student_id": "in16/00040/25",
+        "name": "diana prince",
+        "age": 18,
+        "email": "kipkoechbarack@gmail.com",
+        "course": "Software Engineering",
+        "grade": 67.0
+    },
+    {
+        "student_id": "S101",
+        "name": "Alice Johnson",
+        "age": 20,
+        "email": "alice.johnson@example.com",
+        "course": "Computer Science",
+        "grade": 92.5
+    },
+    {
+        "student_id": "S102",
+        "name": "Bob Smith",
+        "age": 22,
+        "email": "bob.smith@example.com",
+        "course": "Mechanical Engineering",
+        "grade": 84.0
+    },
+    {
+        "student_id": "S103",
+        "name": "Carol Williams",
+        "age": 21,
+        "email": "carol.w@example.com",
+        "course": "Data Science",
+        "grade": 88.75
+    }
+]

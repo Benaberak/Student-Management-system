@@ -1,0 +1,26 @@
+[
+    {
+        "username": "admin",
+        "email": "admin@edutrack.local",
+        "password_hash": "e1573d6e561b0130acf466bffa2ae1c7bb871da83b2b8359b108af1a0a74be01",
+        "salt": "a9bae2de1fa81ad81fca6a40edd8f892",
+        "role": "admin",
+        "created_at": "2026-10-04T11:42:28.241710+00:00"
+    },
+    {
+        "username": "new_instructor",
+        "email": "instructor@school.edu",
+        "password_hash": "b5430abc756deb6c09e7c69169dc65ea67f66b0d0e9c80aeef84eba7081159f5",
+        "salt": "3d0e255631cdc0e18ec07d30a811f357",
+        "role": "staff",
+        "created_at": "2026-10-04T11:42:28.410603+00:00"
+    },
+    {
+        "username": "Barak_707",
+        "email": "kipkoechbarack@gmail.com",
+        "password_hash": "d83693cb15046ca368d71c9057dee543c7891a8d6efa0a99bb30c34c73d4ef1b",
+        "salt": "5fdf8469622705b568a415dfc0955689",
+        "role": "admin",
+        "created_at": "2026-10-04T11:55:09.353509+00:00"
+    }
+]
